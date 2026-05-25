@@ -1,0 +1,9 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\1.c
+GPT Answer: ['assert(x >= y && x >= 1 && y >= 0 && y <= 100000);', 'assert((y >= 0) && (x >= 1) && (x >= y));', 'assert(y >= 0);', 'assert(x == 1 + y * (y - 1) / 2);', 'assert(x >= y);', 'assert(2*x == 2 + y*(y-1));']
+AnsSet: ['x >= y', 'x >= 1', 'y >= 0', 'y <= 100000', '(y >= 0)', '(x >= 1)', '(x >= y)', 'x == 1 + y * (y - 1) / 2', '2*x == 2 + y*(y-1)']
+Candidate: assert(x >= y && x >= 1 && y >= 0 && y <= 100000);
+SMTLIB2: (assert (and (and (and (>= x y) (>= x 1)) (>= y 0)) (<= y 100000)))
+ (and (and (and (>= x y) (>= x 1)) (>= y 0)) (<= y 100000))
+The answer is :  assert(x >= y && x >= 1 && y >= 0 && y <= 100000);
+Time cost is :  234.40030550956726
+The proposal times is :  1

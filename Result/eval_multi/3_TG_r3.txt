@@ -1,0 +1,21 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\3.c
+GPT Answer: ['assert(0 <= x && x <= 5);', 'assert((x == 0) || (z >= y));', 'assert((x < 5) || (z >= y));', 'assert(x == 0 || z >= y);', 'assert(x < 5 || z >= y);', 'assert(x == 0);']
+AnsSet: ['0 <= x', 'x <= 5', '((x == 0))||((z >= y))', '((x < 5))||((z >= y))', '(x == 0)||(z >= y)', '(x < 5)||(z >= y)']
+Candidate: assert(0 <= x && x <= 5);
+SMTLIB2: (assert (and (<= 0 x) (<= x 5)))
+ (and (<= 0 x) (<= x 5))
+n{'y': 0, 'z': -1, 'x': 5}
+Size of CE: 1
+GPT Answer: ['assert(0 <= x && x <= 5);', 'assert((x == 0) || (z >= y));', 'assert((x < 5) || (z >= y));', 'assert(x == 0 || z >= y);', 'assert(x < 5 || z >= y);', 'assert(x == 0);', 'assert(0 <= x && x <= 5 && (x == 0 || z >= y));']
+AnsSet: ['0 <= x', 'x <= 5', '((x == 0))||((z >= y))', '((x < 5))||((z >= y))', '(x == 0)||(z >= y)', '(x < 5)||(z >= y)', '(x == 0 || z >= y)']
+GPT Answer: ['assert(0 <= x && x <= 5);', 'assert((x == 0) || (z >= y));', 'assert((x < 5) || (z >= y));', 'assert(x == 0 || z >= y);', 'assert(x < 5 || z >= y);', 'assert(x == 0);', 'assert(0 <= x && x <= 5 && (x == 0 || z >= y));']
+AnsSet: ['0 <= x', 'x <= 5', '((x == 0))||((z >= y))', '((x < 5))||((z >= y))', '(x == 0)||(z >= y)', '(x < 5)||(z >= y)', '(x == 0 || z >= y)']
+=================Verifivation Begin=================
+CombineCandidate: assert((0 <= x) && (x <= 5) && (((x == 0))||((z >= y))) && (((x < 5))||((z >= y))) && ((x == 0)||(z >= y)) && ((x < 5)||(z >= y)) && ((x == 0 || z >= y)));
+CombineSMTLIB2: (assert (and (and (and (and (and (and (<= 0 x) (<= x 5)) (or (= x 0) (>= z y))) (or (< x 5) (>= z y))) (or (= x 0) (>= z y))) (or (< x 5) (>= z y))) (or (= x 0) (>= z y))))
+ (and (and (and (and (and (and (<= 0 x) (<= x 5)) (or (= x 0) (>= z y))) (or (< x 5) (>= z y))) (or (= x 0) (>= z y))) (or (< x 5) (>= z y))) (or (= x 0) (>= z y)))
+Correct loop invariant
+=================Verifivation Compelete=================
+The answer is :  assert((0 <= x) && (x <= 5) && (((x == 0))||((z >= y))) && (((x < 5))||((z >= y))) && ((x == 0)||(z >= y)) && ((x < 5)||(z >= y)) && ((x == 0 || z >= y)));
+Time cost is :  513.7616493701935
+The proposal times is :  2

@@ -1,0 +1,21 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\2.c
+GPT Answer: ['assert(x >= 1 && y >= 0);', 'assert(x >= y);', 'assert(x == 1 + y*(y-1)/2);', 'assert(y >= 0);', 'assert(y <= 1000);', 'assert(2*x == y*(y-1) + 2);', 'assert((y >= 0) && (x >= 1) && (x >= y));', 'assert(x == 1 + (y * (y - 1)) / 2);']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', 'x == 1 + y*(y-1)/2', 'y <= 1000', '2*x == y*(y-1) + 2', '(y >= 0)', '(x >= 1)', '(x >= y)', 'x == 1 + (y * (y - 1)) / 2']
+Candidate: assert(x >= 1 && y >= 0);
+SMTLIB2: (assert (and (>= x 1) (>= y 0)))
+ (and (>= x 1) (>= y 0))
+n{'y': 1000, 'x': 1}
+Size of CE: 1
+GPT Answer: ['assert(x >= 1 && y >= 0);', 'assert(x >= y);', 'assert(x == 1 + y*(y-1)/2);', 'assert(y >= 0);', 'assert(y <= 1000);', 'assert(2*x == y*(y-1) + 2);', 'assert((y >= 0) && (x >= 1) && (x >= y));', 'assert(x == 1 + (y * (y - 1)) / 2);', 'assert(x >= y && x >= 1 && y >= 0);']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', 'x == 1 + y*(y-1)/2', 'y <= 1000', '2*x == y*(y-1) + 2', '(y >= 0)', '(x >= 1)', '(x >= y)', 'x == 1 + (y * (y - 1)) / 2']
+GPT Answer: ['assert(x >= 1 && y >= 0);', 'assert(x >= y);', 'assert(x == 1 + y*(y-1)/2);', 'assert(y >= 0);', 'assert(y <= 1000);', 'assert(2*x == y*(y-1) + 2);', 'assert((y >= 0) && (x >= 1) && (x >= y));', 'assert(x == 1 + (y * (y - 1)) / 2);', 'assert(x >= y && x >= 1 && y >= 0);', 'assert(x >= 1 && y >= 0 && 2*x == y*(y-1) + 2);']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', 'x == 1 + y*(y-1)/2', 'y <= 1000', '2*x == y*(y-1) + 2', '(y >= 0)', '(x >= 1)', '(x >= y)', 'x == 1 + (y * (y - 1)) / 2']
+=================Verifivation Begin=================
+CombineCandidate: assert((x >= 1) && (y >= 0) && (x >= y) && (x == 1 + y*(y-1)/2) && (y <= 1000) && (2*x == y*(y-1) + 2) && ((y >= 0)) && ((x >= 1)) && ((x >= y)) && (x == 1 + (y * (y - 1)) / 2));
+CombineSMTLIB2: (assert (and (and (and (and (and (and (and (and (and (>= x 1) (>= y 0)) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (<= y 1000)) (= (* 2 x) (+ (* y (- y 1)) 2))) (>= y 0)) (>= x 1)) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2)))))
+ (and (and (and (and (and (and (and (and (and (>= x 1) (>= y 0)) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (<= y 1000)) (= (* 2 x) (+ (* y (- y 1)) 2))) (>= y 0)) (>= x 1)) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2))))
+Correct loop invariant
+=================Verifivation Compelete=================
+The answer is :  assert((x >= 1) && (y >= 0) && (x >= y) && (x == 1 + y*(y-1)/2) && (y <= 1000) && (2*x == y*(y-1) + 2) && ((y >= 0)) && ((x >= 1)) && ((x >= y)) && (x == 1 + (y * (y - 1)) / 2));
+Time cost is :  335.13932514190674
+The proposal times is :  2

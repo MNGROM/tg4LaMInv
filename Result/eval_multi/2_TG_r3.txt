@@ -1,0 +1,9 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\2.c
+GPT Answer: ['assert( (y >= 0) && (x >= 1) && (x == 1 + y*(y-1)/2) && (x >= y) );', 'assert((x >= y) && (x >= 1) && (y >= 0) && (x == 1 + (y * (y - 1)) / 2));', 'assert(y >= 0);', 'assert(x >= 1);', 'assert(x >= y);', 'assert(x == 1 + y*(y - 1)/2);', 'assert(y >= 0 && x == 1 + y*(y-1)/2 && x >= y);']
+AnsSet: ['(y >= 0)', '(x >= 1)', '(x == 1 + y*(y-1)/2)', '(x >= y)', '(x == 1 + (y * (y - 1)) / 2)', 'y >= 0', 'x >= 1', 'x >= y', 'x == 1 + y*(y - 1)/2', 'x == 1 + y*(y-1)/2']
+Candidate: assert( (y >= 0) && (x >= 1) && (x == 1 + y*(y-1)/2) && (x >= y) );
+SMTLIB2: (assert (and (and (and (>= y 0) (>= x 1)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (>= x y)))
+ (and (and (and (>= y 0) (>= x 1)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (>= x y))
+The answer is :  assert( (y >= 0) && (x >= 1) && (x == 1 + y*(y-1)/2) && (x >= y) );
+Time cost is :  228.9978482723236
+The proposal times is :  1

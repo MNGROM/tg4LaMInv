@@ -1,0 +1,4 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\3.c
+GPT Answer: ['assert(0 <= x && x <= 5);', 'assert((x == 0) || (y <= z));', 'assert((x == 0) || (z >= y));', 'assert((x < 5) || (z >= y));']
+AnsSet: ['0 <= x', 'x <= 5', '((x == 0))||((y <= z))', '((x == 0))||((z >= y))', '((x < 5))||((z >= y))']
+Loop invariant Inference is OOT

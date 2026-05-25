@@ -1,0 +1,21 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\2.c
+GPT Answer: ['assert(y >= 0);', 'assert(x >= 1);', 'assert(x == 1 + (y * (y - 1)) / 2);', 'assert(x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert(x == 1 + (y*(y-1))/2);']
+AnsSet: ['y >= 0', 'x >= 1', 'x == 1 + (y * (y - 1)) / 2', 'x >= y', 'x == 1 + (y*(y-1))/2']
+Candidate: assert(y >= 0);
+SMTLIB2: (assert (>= y 0))
+ (>= y 0)
+n{'y': 1000, 'x': 999}
+Size of CE: 1
+GPT Answer: ['assert(y >= 0);', 'assert(x >= 1);', 'assert(x == 1 + (y * (y - 1)) / 2);', 'assert(x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert(x == 1 + (y*(y-1))/2);', 'assert(x >= y && y >= 0 && x >= 1);']
+AnsSet: ['y >= 0', 'x >= 1', 'x == 1 + (y * (y - 1)) / 2', 'x >= y', 'x == 1 + (y*(y-1))/2']
+GPT Answer: ['assert(y >= 0);', 'assert(x >= 1);', 'assert(x == 1 + (y * (y - 1)) / 2);', 'assert(x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert(x == 1 + (y*(y-1))/2);', 'assert(x >= y && y >= 0 && x >= 1);']
+AnsSet: ['y >= 0', 'x >= 1', 'x == 1 + (y * (y - 1)) / 2', 'x >= y', 'x == 1 + (y*(y-1))/2']
+=================Verifivation Begin=================
+CombineCandidate: assert((y >= 0) && (x >= 1) && (x == 1 + (y * (y - 1)) / 2) && (x >= y) && (x == 1 + (y*(y-1))/2));
+CombineSMTLIB2: (assert (and (and (and (and (>= y 0) (>= x 1)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2)))))
+ (and (and (and (and (>= y 0) (>= x 1)) (= x (+ 1 (/ (* y (- y 1)) 2)))) (>= x y)) (= x (+ 1 (/ (* y (- y 1)) 2))))
+Correct loop invariant
+=================Verifivation Compelete=================
+The answer is :  assert((y >= 0) && (x >= 1) && (x == 1 + (y * (y - 1)) / 2) && (x >= y) && (x == 1 + (y*(y-1))/2));
+Time cost is :  339.4928824901581
+The proposal times is :  2

@@ -1,0 +1,21 @@
+Begin_process:   D:\now_to_use\work4sci\code\LaM4Inv\Benchmarks\Linear\c\1.c
+GPT Answer: ['assert(x >= 1);', 'assert(y >= 0);', 'assert(x >= y);', 'assert(x >= 1 && y >= 0 && x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert((x >= 1) && (y >= 0) && (x >= y));', 'assert((x >= y) && (x >= 1) && (y >= 0));']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', '(x >= 1)', '(y >= 0)', '(x >= y)']
+Candidate: assert(x >= 1);
+SMTLIB2: (assert (>= x 1))
+ (>= x 1)
+i({'y': -1, 'x': 1}, {'x': 0, 'y': 0})
+Size of CE: 1
+GPT Answer: ['assert(x >= 1);', 'assert(y >= 0);', 'assert(x >= y);', 'assert(x >= 1 && y >= 0 && x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert((x >= 1) && (y >= 0) && (x >= y));', 'assert((x >= y) && (x >= 1) && (y >= 0));', 'assert((2*(x - 1) == y*(y - 1)) && (y >= 0) && (y <= 100000));']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', '(x >= 1)', '(y >= 0)', '(x >= y)', '(2*(x - 1) == y*(y - 1))', '(y <= 100000)']
+GPT Answer: ['assert(x >= 1);', 'assert(y >= 0);', 'assert(x >= y);', 'assert(x >= 1 && y >= 0 && x >= y);', 'assert(y >= 0 && x >= 1 && x >= y);', 'assert((x >= 1) && (y >= 0) && (x >= y));', 'assert((x >= y) && (x >= 1) && (y >= 0));', 'assert((2*(x - 1) == y*(y - 1)) && (y >= 0) && (y <= 100000));', 'assert(x >= y && y >= 0 && x >= 1);']
+AnsSet: ['x >= 1', 'y >= 0', 'x >= y', '(x >= 1)', '(y >= 0)', '(x >= y)', '(2*(x - 1) == y*(y - 1))', '(y <= 100000)']
+=================Verifivation Begin=================
+CombineCandidate: assert((x >= 1) && (y >= 0) && (x >= y) && ((x >= 1)) && ((y >= 0)) && ((x >= y)) && ((2*(x - 1) == y*(y - 1))) && ((y <= 100000)));
+CombineSMTLIB2: (assert (and (and (and (and (and (and (and (>= x 1) (>= y 0)) (>= x y)) (>= x 1)) (>= y 0)) (>= x y)) (= (* 2 (- x 1)) (* y (- y 1)))) (<= y 100000)))
+ (and (and (and (and (and (and (and (>= x 1) (>= y 0)) (>= x y)) (>= x 1)) (>= y 0)) (>= x y)) (= (* 2 (- x 1)) (* y (- y 1)))) (<= y 100000))
+Correct loop invariant
+=================Verifivation Compelete=================
+The answer is :  assert((x >= 1) && (y >= 0) && (x >= y) && ((x >= 1)) && ((y >= 0)) && ((x >= y)) && ((2*(x - 1) == y*(y - 1))) && ((y <= 100000)));
+Time cost is :  323.2994496822357
+The proposal times is :  2
